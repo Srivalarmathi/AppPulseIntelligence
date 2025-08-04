@@ -1,0 +1,6 @@
+Feature,Importance
+log_reviews,0.35005116542419595
+Update_Recency,0.3256713745108349
+Category,0.16437486054156059
+log_installs,0.102906226434817
+Size_Bucket_Encoded,0.05699637308859157
